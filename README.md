@@ -1,4 +1,4 @@
-### Mikhail Chechin · GPU numerics, measured
+### Michael Chechin · GPU numerics, measured
 
 Full-stack engineer for 20 years (PHP / Laravel / Vue still pays the bills). For the
 last year the work has been **numerical code on the GPU in Python and WGSL** — taking a
