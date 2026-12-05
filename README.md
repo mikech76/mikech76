@@ -1,7 +1,12 @@
 ### Michael Chechin — GPU compute for big numeric data
 
-PHP / Laravel developer for 20 years, and that trade still pays — not hiding it.
-What I do now is heavier: **large numeric workloads on the GPU**. Python on the host,
+I studied at Tomsk State University's Radiophysics Faculty (1998), in the Department
+of Mathematical Logic and Design, and since 1997 I have built government portals, a
+freight exchange, CRM and billing systems, and led a small development team. GPU
+numerics is my main hobby now: Python and WGSL/WebGPU, where the rule is the same:
+measure it, then claim it.
+
+The GPU work is heavier: **large numeric workloads on the GPU**. Python on the host,
 WGSL kernels on the device, arrays too big to loop over in Python, a little data
 science on top, and AI coding agents where they genuinely save days.
 
